@@ -1,0 +1,22 @@
+messages = [ "I am happy ", "I am the best", "I am pretty"]
+
+for msg in messages:
+  text = msg.lower()
+
+  if "happy" in text:
+    mood = "+ve"
+
+  elif "best" in text:
+    mood = "+ve"
+
+  elif "pretty" in text:
+    mood = "+ve"
+
+  else:
+    mood = "still +ve"
+
+  #print("Type a message : ", msg)
+  message = input("Type a message : ")
+  print("Detected mood : ", mood)
+  print("-"*20)
+  print("HAVE A GOOD DAY!\n")
